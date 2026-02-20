@@ -1,0 +1,21 @@
+PASSWORD GENERATOR
+
+USER INPUT
+	PASSWORD LENGTH
+	SYMBOLS	
+		Create string of all symbols to grab from
+			make Array struct for length? 
+
+RANDOMIZER
+	From string of all symbols, find out how to use randomization to randomize each index and make a new string
+	Allow the user to "reroll" with their settings
+
+EDITING PARAMETERS
+	user can select an option to edit the symbols they are pulling from
+		1. LOWERCASE LETTERS
+		2. UPPERCASE LETTERS
+		3. NUMBERS
+		4. SYMBOLS
+	flag is set for whether or not the symbols are included. Adding symbols is easy, but very unsure on how to remove symbols
+	User can edit length also. When randomizer is called, it will have a parameter to change length
+
